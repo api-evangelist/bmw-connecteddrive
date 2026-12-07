@@ -66,7 +66,7 @@
 
 BMW ConnectedDrive is BMW Group's umbrella for connected vehicle services spanning navigation, remote services, intelligent emergency call, ConnectedDrive Store add-ons, and the My BMW app. Programmatic access for customers, third-party developers, and the repair-and-maintenance ecosystem is consolidated under the BMW Open Data Platform / BMW CarData. CarData exposes an OAuth 2.0 Device Code Flow protected REST API at api-cardata.bmwgroup.com for retrieving static vehicle metadata (basicData), telematics, charging history, smart maintenance tyre diagnosis, location-based charging settings, vehicle images, and managing data "containers" that scope which telematics descriptors a client is authorized to read. A companion MQTT 3.1.1 streaming service at customer.streaming-cardata.bmwgroup.com:9000 (TLS) pushes live container data on the per-VIN topic `{gcid}/{vin}`. CarData is the EU regulatory successor to the legacy BMW ConnectedDrive REST endpoints used by the My BMW app and is the canonical surface for third-party automotive integrations, including independent repair, fleet, charging, and home-automation use cases.
 
-**Areas:** Automotive · Connected Vehicles · Telematics · Vehicle Data · CarData · ConnectedDrive · Electric Vehicles · Charging · MQTT · Streaming · Authentication · Device Code Flow
+**Areas:** Automotive · Connected Vehicles · Telematics · Vehicle Data · Car Data · Connected Drive · Electric Vehicles · Charging · MQTT · Streaming · OAuth · Device Code Flow
 
 ## BMW ConnectedDrive on APIs.io
 
@@ -87,7 +87,27 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Bmw Connecteddrive Agentic Access](https://apis.io/agentic-access/bmw-connecteddrive/bmw-connecteddrive-agentic-access/)
+- [BMW ConnectedDrive Agentic Access](https://apis.io/agentic-access/bmw-connecteddrive/bmw-connecteddrive-agentic-access/)
+
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [ChargingHistoryResponseDto](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-charging-history-response-dto/)
+- [ContainerDetailsDto](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-container-details-dto/)
+- [ContainerListDto](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-container-list-dto/)
+- [CreateContainerRequest](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-create-container-request/)
+- [ExVeTelematicDataResponseDto](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-ex-ve-telematic-data-response-dto/)
+- [LocationBasedChargingSettingsDto](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-location-based-charging-settings-dto/)
+- [SmartMaintenanceTyreDiagnosisDto](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-smart-maintenance-tyre-diagnosis-dto/)
+- [VehicleDto](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-vehicle-dto/)
+- [VehicleMappingDto](https://apis.io/schemas/bmw-connecteddrive/bmw-connecteddrive-vehicle-mapping-dto/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bmw Connecteddrive Context](https://apis.io/jsonld/bmw-connecteddrive/bmw-connecteddrive-context/)
 
 #### Collections (3)
 
@@ -97,12 +117,18 @@ Postman and Open Collection request collections.
 - [CARDATA Containers API](https://apis.io/collections/bmw-connecteddrive/open-bmw-connecteddrive-containers-api/)
 - [CARDATA Containers Vehicles API](https://apis.io/collections/bmw-connecteddrive/open-bmw-connecteddrive-vehicles-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BMW ConnectedDrive API Rules](https://apis.io/rules/bmw-connecteddrive/bmw-connecteddrive-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bmw Connecteddrive Authentication](https://apis.io/security/bmw-connecteddrive/bmw-connecteddrive-authentication/)
-- [Bmw Connecteddrive Domain Security](https://apis.io/security/bmw-connecteddrive/bmw-connecteddrive-domain-security/)
+- [BMW ConnectedDrive Authentication](https://apis.io/security/bmw-connecteddrive/bmw-connecteddrive-authentication/)
+- [BMW ConnectedDrive Domain Security](https://apis.io/security/bmw-connecteddrive/bmw-connecteddrive-domain-security/)
 
 ## Where to find this API
 
@@ -117,7 +143,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.7** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -128,7 +154,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 33.3 |
 | Access clarity | 23.7 |
 
-**Agent readiness 23.0** — agent-aware
+**Agent readiness 27.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -151,6 +177,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
