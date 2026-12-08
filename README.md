@@ -123,12 +123,19 @@ Spectral rulesets for the provider's contracts.
 
 - [BMW ConnectedDrive API Rules](https://apis.io/rules/bmw-connecteddrive/bmw-connecteddrive-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [BMW ConnectedDrive Authentication](https://apis.io/security/bmw-connecteddrive/bmw-connecteddrive-authentication/)
 - [BMW ConnectedDrive Domain Security](https://apis.io/security/bmw-connecteddrive/bmw-connecteddrive-domain-security/)
+- [BMW ConnectedDrive Vulnerability Disclosure](https://apis.io/security/bmw-connecteddrive/bmw-connecteddrive-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [BMW ConnectedDrive Plans Pricing](https://apis.io/plans/bmw-connecteddrive/bmw-connecteddrive-plans-pricing/)
 
 ## Where to find this API
 
@@ -137,24 +144,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.bmwgroup.com/)
 - [Documentation](https://bmw-cardata.bmwgroup.com/customer/public/api-documentation)
 - [Blog](https://www.press.bmwgroup.com/global/rss)
+- [Security](https://www.bmwgroup.com/de/general/Security.html)
 - [Terms of service](https://www.bmw.com/en/footer/metanavigation/legal-notice-pool/legal-notice.html)
 - [Privacy policy](https://www.bmw.com/en/footer/metanavigation/privacy-policy.html)
 - [GitHub](https://github.com/bmwcarit)
 
 ## API Evangelist rating
 
-**Kin Score 28.7** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 30.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.0 |
-| Contract quality | 47.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Discoverability | 58.9 |
+| Contract quality | 53.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 27.2** — agent-aware
+**Agent readiness 26.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,8 +187,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bmw-connecteddrive/](https://apis.io/providers/bmw-connecteddrive/).
 
